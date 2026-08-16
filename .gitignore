@@ -1,0 +1,8 @@
+# Python 虚拟环境残留（原始 PDF 已另存到 00-原始计划/）
+.venv/
+__pycache__/
+*.pyc
+
+# md2pdf 中间产物
+.build/
+.md2pdf_*.html
